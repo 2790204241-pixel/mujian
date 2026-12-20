@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">幕间</string>
+    <string name="widget_name">幕间 · 追剧看板</string>
+    <string name="widget_description">主屏展示在看数量、本周已看、连续打卡与当前在追进度，一键打开幕间片库。</string>
+</resources>
